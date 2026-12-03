@@ -30,7 +30,7 @@ Las tecnologías utilizadas corresponden a las implementadas en el desarrollo de
 
 ### 🌐 Sitio web
 
-**Enlace:** [Japón, donde florecen las tradiciones](https://hannahabreo1717.github.io/japon-donde-florecen-las-tradiciones/)
+**Enlace:** [Japón, donde florecen las tradiciones](https://hannahabreo1717.github.io/Japon-Donde-Florecen-Las-Tradiciones/)
 
 ---
 
